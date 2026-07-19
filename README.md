@@ -55,11 +55,8 @@
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FabiolahXuLin&show_icons=true&hide_border=true&title_color=FF69B4&icon_color=FF1493&text_color=333333&bg_color=FFF0F5" alt="Fabiolah's GitHub stats" width="48%" />
+
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=FabiolahXuLin&hide_border=true&background=FFF0F5&ring=FF69B4&fire=FF1493&currStreakLabel=FF69B4&sideLabels=FF69B4&currStreakNum=333333&sideNums=333333&dates=999999" alt="streak stats" width="48%" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FabiolahXuLin&layout=compact&hide_border=true&title_color=FF69B4&text_color=333333&bg_color=FFF0F5" alt="top languages" />
-</p>
+
